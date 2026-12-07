@@ -500,6 +500,7 @@
       grid-template-columns: repeat(3, 1fr);
       gap: var(--space-4);
     }
+    .mk-videos-row--four { grid-template-columns: repeat(4, 1fr); }
     .mk-videos-row + .mk-videos-row {
       margin-top: var(--space-4);
     }
@@ -1203,7 +1204,7 @@
     <h2 class="mk-section-heading reveal reveal-delay-1">Videos I love<span class="accent">.</span></h2>
 
     <div class="mk-videos-row-label reveal">Long form</div>
-    <div class="mk-videos-row reveal" id="longformVideos">
+    <div class="mk-videos-row mk-videos-row--four reveal" id="longformVideos">
       <div class="mk-videos-loading">Loading videos...</div>
     </div>
 
@@ -1399,7 +1400,7 @@
        ============================================ */
     const YT_API_KEY = 'AIzaSyD4HPsJNWAw5BmY8KAo4_Um-97tySvj3l4';
     const YT_CHANNEL_ID = 'UCf8caU6SJh_CYq_YrkQaF6w';
-    const LONGFORM_IDS = ['wQgXt7a-Z8E', 'qM30ovCoAGE', 'zftcM59ASnk'];
+    const LONGFORM_IDS = ['5uw87QTj2Ok', 'wQgXt7a-Z8E', 'qM30ovCoAGE', 'zftcM59ASnk'];
 
     function formatShort(n) {
       if (n >= 1000000) return (n / 1000000).toFixed(1).replace(/\.0$/, '') + 'M';
