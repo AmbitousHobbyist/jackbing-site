@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jack Bing, Here For a Good Time</title>
-  <meta name="description" content="Jack Bing, Content creator, designer, and founder of Wildflower. Creating, learning, entertaining. 13,300+ YouTube subscribers, 740+ videos, daily uploads.">
+  <meta name="description" content="Jack Bing, Content creator, designer, and founder of Wildflower. Creating, learning, entertaining. 14,900+ YouTube subscribers, 1,500+ videos, daily uploads.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -1750,19 +1750,19 @@
     <div class="container">
       <div class="live-banner-inner">
         <div class="live-banner-stat reveal">
-          <div class="live-banner-number"><span class="count-up" data-target="13300" data-suffix="+">0</span></div>
+          <div class="live-banner-number"><span class="count-up" data-live="subscribers" data-target="14900" data-suffix="+">0</span></div>
           <div class="live-banner-label">Subscribers</div>
         </div>
         <div class="live-banner-stat reveal reveal-delay-1">
-          <div class="live-banner-number"><span class="count-up" data-target="9307912" data-suffix="" data-format="short">0</span></div>
+          <div class="live-banner-number"><span class="count-up" data-live="views" data-target="11140111" data-suffix="" data-format="short">0</span></div>
           <div class="live-banner-label">Total Views</div>
         </div>
         <div class="live-banner-stat reveal reveal-delay-2">
-          <div class="live-banner-number"><span class="count-up" data-target="1239" data-suffix="+">0</span></div>
+          <div class="live-banner-number"><span class="count-up" data-live="videos" data-target="1538" data-suffix="+">0</span></div>
           <div class="live-banner-label">Videos Published</div>
         </div>
         <div class="live-banner-stat reveal reveal-delay-3">
-          <div class="live-banner-number"><span class="count-up" data-target="7100" data-suffix="+">0</span></div>
+          <div class="live-banner-number"><span class="count-up" data-target="7300" data-suffix="+">0</span></div>
           <div class="live-banner-label">TikTok Followers</div>
         </div>
       </div>
@@ -1899,12 +1899,12 @@
     <div class="section-label reveal">By the Numbers</div>
     <div class="stats-grid">
       <div class="stat-card reveal reveal-delay-1" data-spotlight>
-        <div class="stat-card-number"><span class="count-up" data-target="13300" data-suffix="+">0</span></div>
-        <div class="stat-card-label">YouTube subscribers and climbing. Growing 400-500 new subs every month.</div>
+        <div class="stat-card-number"><span class="count-up" data-live="subscribers" data-target="14900" data-suffix="+">0</span></div>
+        <div class="stat-card-label">YouTube subscribers and climbing.</div>
         <span class="stat-card-tag"><span class="live-dot"></span> Growing</span>
       </div>
       <div class="stat-card reveal reveal-delay-2" data-spotlight>
-        <div class="stat-card-number"><span class="count-up" data-target="7100" data-suffix="+">0</span></div>
+        <div class="stat-card-number"><span class="count-up" data-target="7300" data-suffix="+">0</span></div>
         <div class="stat-card-label">TikTok followers with a highly engaged, returning audience.</div>
       </div>
       <div class="stat-card reveal reveal-delay-3" data-spotlight>
@@ -1912,12 +1912,12 @@
         <div class="stat-card-label">Combined views per video across YouTube and TikTok.</div>
       </div>
       <div class="stat-card reveal reveal-delay-1" data-spotlight>
-        <div class="stat-card-number"><span class="count-up" data-target="9307912" data-suffix="" data-format="short">0</span></div>
+        <div class="stat-card-number"><span class="count-up" data-live="views" data-target="11140111" data-suffix="" data-format="short">0</span></div>
         <div class="stat-card-label">Total video views across all content on YouTube.</div>
         <span class="stat-card-tag">And counting</span>
       </div>
       <div class="stat-card reveal reveal-delay-2" data-spotlight>
-        <div class="stat-card-number"><span class="count-up" data-target="1239" data-suffix="+">0</span></div>
+        <div class="stat-card-number"><span class="count-up" data-live="videos" data-target="1538" data-suffix="+">0</span></div>
         <div class="stat-card-label">Videos published and counting. Consistency is the whole game.</div>
       </div>
       <div class="stat-card reveal reveal-delay-3" data-spotlight>
@@ -1930,7 +1930,7 @@
         <span class="stat-card-tag">Trusted</span>
       </div>
       <div class="stat-card reveal reveal-delay-2" data-spotlight>
-        <div class="stat-card-number">17<span class="accent">+</span> Years</div>
+        <div class="stat-card-number"><span id="yearsOnYouTube">18</span><span class="accent">+</span> Years</div>
         <div class="stat-card-label">On YouTube since 2008. One of the longest-running active creators you'll find.</div>
       </div>
       <div class="stat-card reveal reveal-delay-3" data-spotlight>
@@ -2061,7 +2061,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div>
-        <div class="footer-text">&copy; 2026 Jack Bing. Here for a good time.</div>
+        <div class="footer-text">&copy; <span class="js-year">2026</span> Jack Bing. Here for a good time.</div>
         <div class="footer-fact" id="footerFact"><span class="cursor-blink"></span></div>
       </div>
       <div class="footer-right">
@@ -2081,7 +2081,7 @@
        ============================================ */
     const YT_API_KEY = 'AIzaSyD4HPsJNWAw5BmY8KAo4_Um-97tySvj3l4';
     const YT_CHANNEL_ID = 'UCf8caU6SJh_CYq_YrkQaF6w';
-    const FALLBACK = { subscribers: 13300, totalViews: 9307912, videoCount: 1239 };
+    const FALLBACK = { subscribers: 14900, totalViews: 11140111, videoCount: 1538 };
     let liveData = { ...FALLBACK };
 
     async function fetchYouTubeStats() {
@@ -2122,13 +2122,18 @@
       requestAnimationFrame(tick);
     }
 
+    function liveValueFor(el) {
+      const key = el.dataset.live;
+      if (key === 'subscribers') return liveData.subscribers;
+      if (key === 'views') return liveData.totalViews;
+      if (key === 'videos') return liveData.videoCount;
+      return null;
+    }
+
     function updateAllCounters() {
       document.querySelectorAll('.count-up').forEach(el => {
-        let target = parseInt(el.dataset.target, 10);
-        if (target === 13300) target = liveData.subscribers;
-        if (target === 4200000) target = liveData.totalViews;
-        if (target === 1239) target = liveData.videoCount;
-        el.dataset.target = target;
+        const live = liveValueFor(el);
+        if (live) el.dataset.target = live;
       });
     }
 
@@ -2444,8 +2449,10 @@
       const created = new Date('2008-01-20');
       const now = new Date();
       const years = Math.floor((now - created) / (1000 * 60 * 60 * 24 * 365.25));
-      const el = document.getElementById('channelAge');
-      if (el) el.textContent = years;
+      ['channelAge', 'yearsOnYouTube'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = years;
+      });
     })();
 
     /* ============================================
@@ -2454,7 +2461,7 @@
        the number of days since that date.
        ============================================ */
     (function initStreak() {
-      const STREAK_START = new Date('2024-08-01'); // <-- Set the date your streak began
+      const STREAK_START = new Date(2024, 7, 1); // <-- Set the date your streak began
       const now = new Date();
       const days = Math.floor((now - STREAK_START) / (1000 * 60 * 60 * 24));
       const digits = String(days).padStart(3, '0').split('');
@@ -2601,7 +2608,7 @@
         'Jack\'s most-watched Short hit 2.8M views. Not bad for a bloke from NSW.',
         'The first YouTube video was filmed on a phone propped up against a cereal box.',
         'Jack can name every country on a blank map. Go on, test him.',
-        'There are more videos on the channel than days in two years.'
+        'There are more videos on the channel than days in four years.'
       ];
       let factIndex = 0;
       let charIndex = 0;
@@ -2655,6 +2662,8 @@
       el.textContent = display.toLocaleString();
     })();
 
+    document.querySelectorAll('.js-year').forEach(el => { el.textContent = new Date().getFullYear(); });
+
     /* INIT */
     (async function init() {
       await fetchYouTubeStats();
@@ -2665,11 +2674,8 @@
           const ok = await fetchYouTubeStats();
           if (ok) {
             document.querySelectorAll('.count-up.counted').forEach(el => {
-              let target = parseInt(el.dataset.target, 10);
-              let newTarget = target;
-              if (Math.abs(target - 13300) < 5000) newTarget = liveData.subscribers;
-              if (target > 100000) newTarget = liveData.totalViews;
-              if (Math.abs(target - 1239) < 300) newTarget = liveData.videoCount;
+              const target = parseInt(el.dataset.target, 10);
+              const newTarget = liveValueFor(el) || target;
               if (newTarget !== target) {
                 el.dataset.target = newTarget;
                 const suffix = el.dataset.suffix || '';

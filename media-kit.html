@@ -1382,7 +1382,7 @@
   <!-- FOOTER -->
   <footer class="mk-footer">
     <div class="container mk-footer-inner">
-      <div class="mk-footer-text">&copy; 2026 Jack Bing. Media Kit, last updated automatically.</div>
+      <div class="mk-footer-text">&copy; <span class="js-year">2026</span> Jack Bing. Media Kit, last updated automatically.</div>
       <div class="mk-footer-links">
         <a href="/" class="mk-footer-link">← Back to site</a>
         <a href="mailto:management@jackbing.com" class="mk-footer-link">Email</a>
@@ -1478,11 +1478,13 @@
     }
     fetchLovedVideos();
 
+    document.querySelectorAll('.js-year').forEach(el => { el.textContent = new Date().getFullYear(); });
+
     /* ============================================
        STREAK COUNTER
        ============================================ */
     (function initStreak() {
-      const STREAK_START = new Date('2024-08-01');
+      const STREAK_START = new Date(2024, 7, 1);
       const now = new Date();
       const days = Math.floor((now - STREAK_START) / (1000 * 60 * 60 * 24));
       const el = document.getElementById('streakDays');
@@ -1632,7 +1634,7 @@
         y += 12;
 
         // ============ STATS (4 across) ============
-        const streakDays = Math.floor((new Date() - new Date('2024-08-01')) / 86400000);
+        const streakDays = Math.floor((new Date() - new Date(2024, 7, 1)) / 86400000);
         const stats = [
           ['10.3M+', 'Views',           'Last 12 months, YT + TikTok'],
           ['85K',    'Monthly Viewers', 'YouTube, 30-day avg'],
